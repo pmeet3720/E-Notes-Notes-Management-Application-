@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="WebApp_ID" version="3.0">
+  <display-name>Java-session-tracking-login-applicatio</display-name>
+  <welcome-file-list>
+    <welcome-file>login.jsp</welcome-file>
+  </welcome-file-list>
+  
+  <servlet>
+	  	<servlet-name>LoginServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.LoginServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>LoginServlet</servlet-name>
+ 		<url-pattern>/loginServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+	  	<servlet-name>AddItemToCartServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.AddItemToCartServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>AddItemToCartServlet</servlet-name>
+ 		<url-pattern>/addItemToCartServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+	  	<servlet-name>LogoutServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.LogoutServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>LogoutServlet</servlet-name>
+ 		<url-pattern>/logoutServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+	  	<servlet-name>RegisterServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.RegisterServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>RegisterServlet</servlet-name>
+ 		<url-pattern>/registerServlet</url-pattern>
+  </servlet-mapping>
+  
+  <servlet>
+	  	<servlet-name>InsertUserServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.InsertUserServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>InsertUserServlet</servlet-name>
+ 		<url-pattern>/insertUserServlet</url-pattern>
+  </servlet-mapping>
+ 	
+ 	
+ 	
+  <servlet>
+	  	<servlet-name>AddNoteServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.AddNoteServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>AddNoteServlet</servlet-name>
+ 		<url-pattern>/addNoteServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+	  	<servlet-name>ListNoteServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.ListNoteServlet</servlet-class>
+    </servlet>
+  <servlet-mapping>
+ 		<servlet-name>ListNoteServlet</servlet-name>
+ 		<url-pattern>/listNoteServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+	  	<servlet-name>DeleteNoteServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.DeleteNoteServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+ 		<servlet-name>DeleteNoteServlet</servlet-name>
+ 		<url-pattern>/deleteNoteServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+	  	<servlet-name>EditNoteServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.EditNoteServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+ 		<servlet-name>EditNoteServlet</servlet-name>
+ 		<url-pattern>/editNoteServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  <servlet>
+	  	<servlet-name>UpdateNoteServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.UpdateNoteServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+ 		<servlet-name>UpdateNoteServlet</servlet-name>
+ 		<url-pattern>/updateNoteServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+	  	<servlet-name>SearchServlet</servlet-name>
+	  	<servlet-class>com.royal.controller.SearchServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+ 		<servlet-name>SearchServlet</servlet-name>
+ 		<url-pattern>/searchServlet</url-pattern>
+  </servlet-mapping>
+ 	
+</web-app>
